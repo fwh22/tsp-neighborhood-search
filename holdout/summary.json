@@ -1,0 +1,39 @@
+{
+  "phase": "holdout",
+  "first_instance_seed": 74000,
+  "nodes": 50,
+  "instances": 50,
+  "seeds": 3,
+  "budget": 60000,
+  "pairs": 150,
+  "methods": {
+    "2opt": {
+      "mean_length": 5.87910727425602,
+      "pct_shorter_vs_2opt": 0.0,
+      "shorter": 0,
+      "tied": 150,
+      "longer": 0
+    },
+    "2opt_or1": {
+      "mean_length": 5.833350217260149,
+      "pct_shorter_vs_2opt": 0.7782994060379966,
+      "shorter": 99,
+      "tied": 13,
+      "longer": 38
+    },
+    "2opt_or123": {
+      "mean_length": 5.829434265701055,
+      "pct_shorter_vs_2opt": 0.8449073343580249,
+      "shorter": 103,
+      "tied": 12,
+      "longer": 35
+    },
+    "2opt_or123_near8": {
+      "mean_length": 5.806807015040713,
+      "pct_shorter_vs_2opt": 1.2297829558562845,
+      "shorter": 112,
+      "tied": 11,
+      "longer": 27
+    }
+  }
+}

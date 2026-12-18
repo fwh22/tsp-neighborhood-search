@@ -1,0 +1,32 @@
+{
+  "phase": "pilot",
+  "first_instance_seed": 19000,
+  "nodes": 50,
+  "instances": 30,
+  "seeds": 3,
+  "budget": 60000,
+  "pairs": 90,
+  "methods": {
+    "2opt": {
+      "mean_length": 5.747641028859512,
+      "pct_shorter_vs_2opt": 0.0,
+      "shorter": 0,
+      "tied": 90,
+      "longer": 0
+    },
+    "2opt_or1": {
+      "mean_length": 5.7163744534768295,
+      "pct_shorter_vs_2opt": 0.5439897033528984,
+      "shorter": 57,
+      "tied": 14,
+      "longer": 19
+    },
+    "2opt_or123": {
+      "mean_length": 5.722108888953692,
+      "pct_shorter_vs_2opt": 0.44421945938550866,
+      "shorter": 53,
+      "tied": 13,
+      "longer": 24
+    }
+  }
+}
